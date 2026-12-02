@@ -2,13 +2,6 @@
   "productId": "prod-4",
   "prices": [
     {
-      "date": "2026-10-03",
-      "price": 4050,
-      "currency": "INR",
-      "status": "success",
-      "rawData": "₹4,050"
-    },
-    {
       "date": "2026-10-04",
       "price": 1009,
       "currency": "INR",
@@ -420,6 +413,13 @@
       "currency": null,
       "status": "error",
       "error": "Price not found. Page may have changed structure or product may be unavailable. Title: \"Online Shopping India | Buy Mobiles, Electronics, Appliances, Clothing and More Online at Flipkart.com\""
+    },
+    {
+      "date": "2026-12-02",
+      "price": 1755,
+      "currency": "INR",
+      "status": "success",
+      "rawData": "₹1,755"
     }
   ]
 }
