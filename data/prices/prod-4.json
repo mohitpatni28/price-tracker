@@ -2,20 +2,6 @@
   "productId": "prod-4",
   "prices": [
     {
-      "date": "2026-10-04",
-      "price": 1009,
-      "currency": "INR",
-      "status": "success",
-      "rawData": "₹1,009"
-    },
-    {
-      "date": "2026-10-05",
-      "price": 1536,
-      "currency": "INR",
-      "status": "success",
-      "rawData": "₹1,536"
-    },
-    {
       "date": "2026-10-06",
       "price": 1949,
       "currency": "INR",
@@ -420,6 +406,13 @@
       "currency": "INR",
       "status": "success",
       "rawData": "₹1,755"
+    },
+    {
+      "date": "2026-12-04",
+      "price": 761,
+      "currency": "INR",
+      "status": "success",
+      "rawData": "₹761"
     }
   ]
 }
