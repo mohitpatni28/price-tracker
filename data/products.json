@@ -9,7 +9,7 @@
       "lastError": "Price not found on mobile version",
       "groupId": "group-1",
       "addedDate": "2025-06-28",
-      "lastUpdated": "2026-12-08T11:05:19.993Z"
+      "lastUpdated": "2026-12-09T11:48:34.072Z"
     },
     {
       "id": "prod-2",
@@ -20,7 +20,7 @@
       "lastError": "Price not found with any method",
       "groupId": "group-2",
       "addedDate": "2025-06-28",
-      "lastUpdated": "2026-12-08T11:05:28.927Z"
+      "lastUpdated": "2026-12-09T11:48:41.288Z"
     },
     {
       "id": "prod-3",
@@ -28,11 +28,11 @@
       "name": "Kaldan Samudhra Hotel - Deluxe King Pool View",
       "site": "agoda.com",
       "roomType": "Deluxe King Pool View",
-      "status": "active",
-      "lastError": null,
+      "status": "error",
+      "lastError": "Could not find price for Deluxe King Pool View. Check debug output above for page structure.",
       "groupId": "group-3",
       "addedDate": "2025-06-29",
-      "lastUpdated": "2026-12-08T11:05:51.982Z"
+      "lastUpdated": "2026-12-09T11:49:08.194Z"
     },
     {
       "id": "prod-4",
@@ -43,7 +43,7 @@
       "lastError": null,
       "groupId": "group-1",
       "addedDate": "2025-07-06",
-      "lastUpdated": "2026-12-08T11:06:06.898Z"
+      "lastUpdated": "2026-12-09T11:49:22.050Z"
     }
   ]
 }
