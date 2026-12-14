@@ -9,7 +9,7 @@
       "lastError": "Price not found on mobile version",
       "groupId": "group-1",
       "addedDate": "2025-06-28",
-      "lastUpdated": "2026-12-13T13:42:05.587Z"
+      "lastUpdated": "2026-12-14T14:39:28.606Z"
     },
     {
       "id": "prod-2",
@@ -20,7 +20,7 @@
       "lastError": "Price not found with any method",
       "groupId": "group-2",
       "addedDate": "2025-06-28",
-      "lastUpdated": "2026-12-13T13:42:11.910Z"
+      "lastUpdated": "2026-12-14T14:39:34.887Z"
     },
     {
       "id": "prod-3",
@@ -32,7 +32,7 @@
       "lastError": null,
       "groupId": "group-3",
       "addedDate": "2025-06-29",
-      "lastUpdated": "2026-12-13T13:42:32.947Z"
+      "lastUpdated": "2026-12-14T14:39:57.334Z"
     },
     {
       "id": "prod-4",
@@ -43,7 +43,7 @@
       "lastError": null,
       "groupId": "group-1",
       "addedDate": "2025-07-06",
-      "lastUpdated": "2026-12-13T13:42:47.684Z"
+      "lastUpdated": "2026-12-14T14:40:10.393Z"
     }
   ]
 }
